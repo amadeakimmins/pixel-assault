@@ -13,7 +13,7 @@ open tictactoe.html
 
 ## Git & GitHub Workflow
 
-Always commit changes with clean, descriptive messages and push to origin after every meaningful change:
+**After every meaningful change, commit and push immediately.** Never leave work uncommitted. This ensures we can always revert to a working state.
 
 ```
 git add <specific files>
@@ -22,6 +22,12 @@ git push
 ```
 
 Remote: `https://github.com/amadeakimmins/pixel-assault`
+
+Commit granularity guidelines:
+- After completing any feature or fix, commit before moving on
+- After each distinct logical change (e.g. adding an enemy type, fixing a bug, updating UI) — that's its own commit
+- Never batch unrelated changes into one commit
+- Commit messages should be lowercase, imperative, and specific (e.g. `add tank enemy type with HP bar`, not `updates`)
 
 ## Project Structure
 
